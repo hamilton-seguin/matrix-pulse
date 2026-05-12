@@ -1,0 +1,21 @@
+{
+  "name": "matrix-pulse",
+  "displayName": "Matrix Pulse",
+  "description": "Matrix style vscode theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.118.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Matrix Pulse",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Matrix Pulse-color-theme.json"
+      }
+    ]
+  }
+}
