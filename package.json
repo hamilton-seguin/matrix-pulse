@@ -9,6 +9,10 @@
   "categories": [
     "Themes"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hamilton-seguin/matrix-pulse.git"
+  },
   "contributes": {
     "themes": [
       {
